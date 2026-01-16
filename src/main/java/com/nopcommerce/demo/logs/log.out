@@ -1,0 +1,86 @@
+2025-12-06 12:12:327 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (884319374674d774a0a82a8fc417f6f1)] -> link text: Log in]
+2025-12-06 12:12:369 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (884319374674d774a0a82a8fc417f6f1)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 12:12:40 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (b4476551b17918f71e665dd469ff37bf)] -> link text: Log in]
+2025-12-06 12:12:84 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (b4476551b17918f71e665dd469ff37bf)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 12:12:493 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (a8dc6f1737a5f9c302d7565f2818f4d7)] -> link text: Log in]
+2025-12-06 12:12:541 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (a8dc6f1737a5f9c302d7565f2818f4d7)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 12:12:132 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (28de1d5ff19d2b79e1352bf77ad5e099)] -> link text: Log in]
+2025-12-06 12:12:334 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (7fdab8684a15ec5f4549f1f6814f7f23)] -> link text: Log in]
+2025-12-06 12:12:384 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (7fdab8684a15ec5f4549f1f6814f7f23)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 12:12:997 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (15b7242ecf57b44c30be01e2acf12e5a)] -> link text: Log in]
+2025-12-06 12:12:50 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (d13bd86f51ce4ad516f5b5cf908ae711)] -> link text: Log in]
+2025-12-06 12:12:126 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (0b65e9c08b6ef836007dde04b7e71578)] -> link text: Log in]
+2025-12-06 12:12:349 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (259a768b47c40b5478ea8b6397895899)] -> link text: Log in]
+2025-12-06 13:12:459 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (49813e524d281f1a41a411f4d94385cf)] -> link text: Log in]
+2025-12-06 13:12:519 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (49813e524d281f1a41a411f4d94385cf)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 13:12:980 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (49ccef87b753fc1a479e4ffbcc989768)] -> link text: Log in]
+2025-12-06 13:12:129 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (8220feb045008185c680fddbdfddbfa5)] -> link text: Log in]
+2025-12-06 13:12:686 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (d59414daa99328ff89d7dc56d50a1880)] -> link text: Log in]
+2025-12-06 13:12:960 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (7edd60783c9a33a279838af95047d92d)] -> link text: Log in]
+2025-12-06 13:12:137 WARN  FileSystemFontProvider :607 - New fonts found, font cache will be re-built
+2025-12-06 13:12:137 WARN  FileSystemFontProvider :360 - Building on-disk font cache, this may take a while
+2025-12-06 13:12:968 WARN  FileSystemFontProvider :363 - Finished building on-disk font cache, found 377 fonts
+2025-12-06 14:12:543 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (24e1644cb59977a4759eeac3fefbc07d)] -> link text: Log in]
+2025-12-06 14:12:596 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (24e1644cb59977a4759eeac3fefbc07d)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:199 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (8a94c58e2c18082e7c180528d7fe3a64)] -> link text: Log in]
+2025-12-06 14:12:370 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (a7a671ddad2861f8747e4fe9cb3c2ac8)] -> link text: Log in]
+2025-12-06 14:12:422 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (a7a671ddad2861f8747e4fe9cb3c2ac8)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:420 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (70e600c6aca0f98f0a6ceccfafc96e94)] -> link text: Log in]
+2025-12-06 14:12:17 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (6fb53fc4710e264fe48e9546abb5ef4d)] -> link text: Log in]
+2025-12-06 14:12:65 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (6fb53fc4710e264fe48e9546abb5ef4d)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:92 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (fdbd3f3e6187a05791a32d0578510ef7)] -> link text: Log in]
+2025-12-06 14:12:142 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (fdbd3f3e6187a05791a32d0578510ef7)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:960 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (9cc60847f3e8d769ec9f1393ddd87a2a)] -> link text: Log in]
+2025-12-06 14:12:191 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (ab7d5cf385309693b3b11c16a83fceb9)] -> link text: Log in]
+2025-12-06 14:12:239 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (ab7d5cf385309693b3b11c16a83fceb9)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:384 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (6a79db7c443960328169b80479f5d00d)] -> link text: Log in]
+2025-12-06 14:12:31 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (b34912ad10d28b9e2e285581d7d3f66e)] -> link text: Log in]
+2025-12-06 14:12:80 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (b34912ad10d28b9e2e285581d7d3f66e)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:909 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (a552b60c6f82908d45b92aa46ee78cb9)] -> link text: Log in]
+2025-12-06 14:12:332 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (e1f7c47a18e25f7842537b4effd7baa2)] -> link text: Log in]
+2025-12-06 14:12:774 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (e0d22c10484d8c2c6def6d92bfbfae08)] -> link text: Log in]
+2025-12-06 14:12:546 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (3ac5353e34627499cd0af6e21b837ae3)] -> link text: Log in]
+2025-12-06 14:12:595 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (3ac5353e34627499cd0af6e21b837ae3)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:347 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (0380556fa4ad2530b4bf2d1ff2ecd38d)] -> link text: Log in]
+2025-12-06 14:12:474 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (22974d8f52b6b078fb541de33b4b4d88)] -> link text: Log in]
+2025-12-06 14:12:670 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (c659b8c33ccf534fe81b781801291156)] -> link text: Log in]
+2025-12-06 14:12:903 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (bfd14981cfdcf570f9d016cd10d8f02b)] -> link text: Log in]
+2025-12-06 14:12:587 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (dc779396ed27577776a42dad11716c09)] -> link text: Log in]
+2025-12-06 14:12:496 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (f47b4c4876e16c5443cc9ad70947c7db)] -> link text: Log in]
+2025-12-06 14:12:546 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (f47b4c4876e16c5443cc9ad70947c7db)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:44 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (033219495a61d34eeedcdc3d4697bb94)] -> link text: Log in]
+2025-12-06 14:12:89 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (033219495a61d34eeedcdc3d4697bb94)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:808 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (a086f71ea9f7d05a39bba3a78d2f2bb3)] -> link text: Log in]
+2025-12-06 14:12:870 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (a086f71ea9f7d05a39bba3a78d2f2bb3)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2025-12-06 14:12:289 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (af5e96441512fb01ec7c5479f13955fa)] -> link text: Log in]
+2025-12-06 14:12:575 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (33d624f627f033ceed24b29de61a5293)] -> link text: Log in]
+2025-12-06 14:12:920 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (c4c8bf1204d247834517392f121ace5b)] -> link text: Log in]
+2025-12-06 14:12:487 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (4e8ed9a53df0eb6de670572ceb061c8e)] -> link text: Log in]
+2025-12-06 14:12:670 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (01c533cfe74e4a877d3b585ba6c8f1ac)] -> link text: Log in]
+2026-01-15 17:01:519 WARN  FileSystemFontProvider :607 - New fonts found, font cache will be re-built
+2026-01-15 17:01:527 WARN  FileSystemFontProvider :360 - Building on-disk font cache, this may take a while
+2026-01-15 17:01:710 WARN  FileSystemFontProvider :363 - Finished building on-disk font cache, found 377 fonts
+2026-01-15 17:01:597 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (a25ceed0f44db0ccac93599ab9238233)] -> link text: Log in]
+2026-01-15 17:01:833 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 18:01:569 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (bd98dd804763096699693157269a9533)] -> link text: Log in]
+2026-01-15 18:01:654 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 18:01:605 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (d9d7c3c73247609e4e5f3ac9402fcdaf)] -> link text: Log in]
+2026-01-15 18:01:689 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 18:01:920 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (953cee50754403dd1352bd1ad203f6d6)] -> link text: Log in]
+2026-01-15 18:01:138 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 18:01:114 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (74d5516c9bb7acb3cf28769bb48d30ff)] -> link text: Log in]
+2026-01-15 18:01:195 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 18:01:509 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (c9b62ce438d37d60f3f0275b6fe43667)] -> link text: Log in]
+2026-01-15 18:01:630 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 19:01:66 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (08b5ca0ea5a54b9a8b5950069eacb099)] -> link text: Log in]
+2026-01-15 19:01:149 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 19:01:54 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (7d23f8a86dc40236b0e2ade4a5051be4)] -> link text: Log in]
+2026-01-15 19:01:144 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-15 23:01:86 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (2b41ad286bafa01cb8486ba975a84938)] -> link text: Log in]
+2026-01-15 23:01:166 INFO  LoginPage :39 - Getting text from : [[ChromeDriver: chrome on windows (2b41ad286bafa01cb8486ba975a84938)] -> xpath: //h1[normalize-space()='Welcome, Please Sign In!']]
+2026-01-16 11:01:14 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (e829f50f7498d64263246a46c278378b)] -> link text: Log in]
+2026-01-16 11:01:288 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-16 11:01:36 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (0353d2186336486ae3e4665344482f01)] -> link text: Log in]
+2026-01-16 11:01:346 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
+2026-01-16 11:01:172 INFO  HomePage :32 - Clicking on login link : [[ChromeDriver: chrome on windows (d82e149791305e9c1ee50f142fc62627)] -> link text: Log in]
+2026-01-16 11:01:455 INFO  LoginPage :45 - Enter email id : primefivetest@yahoo.com
